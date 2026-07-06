@@ -1,0 +1,44 @@
+Background  
+• Sony Interactive Entertainment (SIE) is a multinational video game and digital entertainment 
+company wholly owned by Japanese multinational conglomerate Sony.  
+• SIE's management aims to perform competitors' analysis, focusing on regional and global 
+trends on the sales of video games across the various gaming platforms. 
+
+
+Data Understanding:
+  
+1. You are provided with four datasets: 
+
+i. video_game_genres.csv 
+ii. video_game_platforms.csv  
+iii. video_game_publishers.csv 
+iv. video_game_sales.csv 
+
+2. Data Dictionary 
+
+video_game_genres.csv
+
+Genre ID – Unique ID of each game genre
+Genre – Name of each game genre
+
+video_game_platforms.csv
+
+Platform ID – Unique ID of each gaming platform
+Platform – Name of each gaming platform type
+
+video_game_publishers.csv
+
+Publisher ID – Unique ID of each game publisher
+Publisher – Name of each game publisher
+
+video_game_sales.csv
+
+Game Name – Unique name of the game
+Publish Year – Year that the game was released
+Platform ID – ID of the platform that the game was released on
+Genre ID – ID of the game genre
+Publisher ID – ID of the game publisher
+NA_Sales – Total sales of the game in North America
+EU_Sales – Total sales of the game in Europe
+JP_Sales – Total sales of the game in Japan
+Other_Sales – Total sales of the game in other regions
